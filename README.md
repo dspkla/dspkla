@@ -270,13 +270,17 @@ Production-grade architectures, automated pipelines, and Cloud-Native blueprints
 </table>
 
 <details>
-<summary><b>💰 Additional Solution: cloud-finops-karpenter (AWS FinOps, Karpenter Graviton/Spot & Cost Auditor CLI)</b></summary>
+<summary><b>💰 Additional Solutions: cloud-finops-karpenter & cloud-migration-architecture-blueprint</b></summary>
 <br/>
 
 * [**`dspkla/cloud-finops-karpenter`**](https://github.com/dspkla/cloud-finops-karpenter): Automated Kubernetes & AWS cost optimization cutting compute spend by **35%–45%**:
   * **Karpenter v1 `NodePool` & `EC2NodeClass`**: Bottlerocket ARM64 Graviton + Spot consolidation with disruption budgets.
-  * **Infracost PR Guardrails**: Pre-deployment infrastructure cost diff baselines.
-  * **Python AWS FinOps Auditor CLI** (`scripts/aws_finops_auditor.py`): Scans unattached EBS volumes, legacy `gp2` -> `gp3` migration targets, and idle Elastic IPs with full `unittest` coverage.
+  * **Governance & Observability**: Tag/budget guardrail policies and Prometheus idle-CPU FinOps alert rules.
+  * **Python & PowerShell Runbooks**: `aws_finops_auditor.py` (with `unittest` suite) and `Invoke-FinOpsTagAudit.ps1`.
+* [**`dspkla/cloud-migration-architecture-blueprint`**](https://github.com/dspkla/cloud-migration-architecture-blueprint): Enterprise cloud migration & cutover framework:
+  * **6R Decision Matrix & Wave Planning**: Dependency-ordered `wave-plan.yaml` with RTO/RPO SLA bounds.
+  * **Checklists & Cutover Runbook**: Pre/during/post-migration checklists and `< 5 min` rollback SOP.
+  * **Validation Automation**: `migration_validator.py` (with `unittest` suite) and `validate-cutover.sh`.
 
 </details>
 
