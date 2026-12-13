@@ -21,7 +21,7 @@
   <a href="#-elite-dora-metrics--operational-sla"><b>DORA Metrics</b></a> •
   <a href="#-enterprise-devops-architecture-matrix"><b>Architecture</b></a> •
   <a href="#-devops--cloud-technology-arsenal"><b>Tech Arsenal</b></a> •
-  <a href="#-flagship-devops-solutions"><b>Flagship Solutions</b></a> •
+  <a href="#-flagship-devops-sre--security-solutions"><b>Flagship Solutions</b></a> •
   <a href="#-certifications--credentials"><b>Certifications</b></a> •
   <a href="#-telemetry--github-metrics"><b>Telemetry</b></a> •
   <a href="#-connect--consulting"><b>Contact</b></a>
@@ -168,27 +168,59 @@ I architect and deliver **self-healing, zero-trust cloud platforms** and **ultra
 
 ---
 
-## 🏆 Flagship DevOps Solutions
+## 🏆 Flagship DevOps, SRE & Security Solutions
 
-Production-grade architectures and automated delivery pipelines engineered for real-world enterprise scale:
+Production-grade architectures, automated pipelines, and Cloud-Native blueprints engineered for real-world enterprise scale:
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <h3 align="center">🌐 <a href="https://github.com/dspkla/infracode">infracode</a></h3>
       <p align="center"><b>Enterprise AWS Multi-Tier VPC & Private EKS IaC</b></p>
-      <p>Modular, highly reusable Terraform architecture providing:</p>
+      <p>Modular, reusable Terraform architecture providing:</p>
       <ul>
-        <li>Multi-AZ VPC with public, private, and isolated database subnets</li>
-        <li>Hardened private-only EKS control plane & managed node groups</li>
-        <li>Encrypted S3 remote backend with DynamoDB state locking</li>
-        <li>Automated Checkov, tfsec & TFLint compliance gates in CI</li>
+        <li>Multi-AZ VPC with public, private & isolated DB subnets</li>
+        <li>Hardened private-only EKS control plane & managed nodes</li>
+        <li>Encrypted S3 remote backend with DynamoDB locking</li>
+        <li>Automated Checkov, Trivy & TFLint CI gates</li>
       </ul>
       <p align="center">
         <img src="https://img.shields.io/badge/Terraform-1.5+-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
         <img src="https://img.shields.io/badge/AWS-EKS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" />
       </p>
     </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🛡️ <a href="https://github.com/dspkla/devsecops">devsecops</a></h3>
+      <p align="center"><b>Shift-Left DevSecOps & Supply Chain Framework</b></p>
+      <p>Reusable pipeline templates embedding strict security gates:</p>
+      <ul>
+        <li>Pre-commit & CI secret scans with TruffleHog & Gitleaks</li>
+        <li>Deep SAST with Semgrep & SCA auditing via Aqua Trivy</li>
+        <li>SPDX/CycloneDX SBOM generation via Syft</li>
+        <li>Kyverno & OPA Rego admission control policies</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Semgrep-SAST-00C853?style=flat-square&logo=semgrep&logoColor=white" />
+        <img src="https://img.shields.io/badge/Kyverno-Policy%20Engine-00B4D8?style=flat-square" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🐳 <a href="https://github.com/dspkla/dockervm">dockervm</a></h3>
+      <p align="center"><b>Immutable Hardened Docker Host VM Builder</b></p>
+      <p>CIS-compliant container host automation featuring:</p>
+      <ul>
+        <li>Packer HCL2 AWS AMI builder with IMDSv2 & GP3 encryption</li>
+        <li>Cloud-init zero-trust bootstrap (UFW, Fail2ban, sysctl)</li>
+        <li>Ansible CIS Docker Benchmark daemon hardening</li>
+        <li>Rootless, read-only Traefik & Node Exporter stack</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Packer-Immutable%20AMI-02A8EF?style=flat-square&logo=packer&logoColor=white" />
+        <img src="https://img.shields.io/badge/Ansible-CIS%20Hardening-EE0000?style=flat-square&logo=ansible&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <h3 align="center">🚀 <a href="https://github.com/dspkla/gitops-kubernetes-cicd">gitops-kubernetes-cicd</a></h3>
       <p align="center"><b>Cloud-Native GitOps Delivery & Kubernetes Engine</b></p>
@@ -197,7 +229,7 @@ Production-grade architectures and automated delivery pipelines engineered for r
         <li>Rootless, multi-stage microservice containerization</li>
         <li>Parametric Helm 3 charts with environment overrides</li>
         <li>ArgoCD declarative sync with automated drift correction</li>
-        <li>Zero-downtime rolling updates with liveness/readiness probes</li>
+        <li>Automated Trivy container vulnerability gating</li>
       </ul>
       <p align="center">
         <img src="https://img.shields.io/badge/ArgoCD-GitOps-EF6134?style=flat-square&logo=argo&logoColor=white" />
@@ -205,22 +237,48 @@ Production-grade architectures and automated delivery pipelines engineered for r
       </p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center">🛡️ <a href="https://github.com/dspkla/devsecops">devsecops</a></h3>
-      <p align="center"><b>Shift-Left DevSecOps & Supply Chain Framework</b></p>
-      <p>Reusable pipeline templates embedding strict security gates:</p>
+      <h3 align="center">📊 <a href="https://github.com/dspkla/k8s-observability-sre-stack">k8s-observability-sre-stack</a></h3>
+      <p align="center"><b>OpenTelemetry, SLO Burn-Rate & Chaos SRE</b></p>
+      <p>Full-stack Kubernetes telemetry & resilience suite:</p>
       <ul>
-        <li>Pre-commit & CI secret scans with TruffleHog and Gitleaks</li>
-        <li>Deep SAST with Semgrep & license auditing with Trivy</li>
-        <li>SPDX/CycloneDX SBOM generation via Syft</li>
-        <li>Cryptographic Cosign image signing & Kyverno admission rules</li>
+        <li>HA Prometheus, Grafana & Loki Helm configurations</li>
+        <li>OpenTelemetry OTLP collector with k8sattributes enrichment</li>
+        <li>Multi-window 99.99% SLO error-budget burn-rate alerts</li>
+        <li>Four Golden Signals dashboard & Chaos Mesh experiments</li>
       </ul>
       <p align="center">
-        <img src="https://img.shields.io/badge/Cosign-Keyless%20Signing-2563EB?style=flat-square" />
-        <img src="https://img.shields.io/badge/Kyverno-Policy%20Engine-00B4D8?style=flat-square" />
+        <img src="https://img.shields.io/badge/Prometheus-SLO%20Alerts-E6522C?style=flat-square&logo=prometheus&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenTelemetry-OTLP-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🔐 <a href="https://github.com/dspkla/zero-trust-k8s-security">zero-trust-k8s-security</a></h3>
+      <p align="center"><b>eBPF Microsegmentation & Runtime Defense</b></p>
+      <p>Defense-in-depth runtime cluster security featuring:</p>
+      <ul>
+        <li>Cilium eBPF L3/L4/L7 zero-trust network policies</li>
+        <li>Falco custom kernel syscall anomaly detection rules</li>
+        <li>Kyverno keyless Cosign image signature enforcement</li>
+        <li>Continuous Trivy Operator CVE & CIS compliance scans</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Cilium-eBPF%20Zero%20Trust-F38020?style=flat-square&logo=cilium&logoColor=white" />
+        <img src="https://img.shields.io/badge/Falco-Runtime%20Security-00AEC7?style=flat-square&logo=falco&logoColor=white" />
       </p>
     </td>
   </tr>
 </table>
+
+<details>
+<summary><b>💰 Additional Solution: cloud-finops-karpenter (AWS FinOps, Karpenter Graviton/Spot & Cost Auditor CLI)</b></summary>
+<br/>
+
+* [**`dspkla/cloud-finops-karpenter`**](https://github.com/dspkla/cloud-finops-karpenter): Automated Kubernetes & AWS cost optimization cutting compute spend by **35%–45%**:
+  * **Karpenter v1 `NodePool` & `EC2NodeClass`**: Bottlerocket ARM64 Graviton + Spot consolidation with disruption budgets.
+  * **Infracost PR Guardrails**: Pre-deployment infrastructure cost diff baselines.
+  * **Python AWS FinOps Auditor CLI** (`scripts/aws_finops_auditor.py`): Scans unattached EBS volumes, legacy `gp2` -> `gp3` migration targets, and idle Elastic IPs with full `unittest` coverage.
+
+</details>
 
 ---
 
